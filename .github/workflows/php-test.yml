@@ -3,13 +3,13 @@ name: PHP Unit Testing
 on:
   push:
     branches: ["main"]
-  pull-request:
+  pull_request:
     branches: ["main"]
 
 
 jobs:
   test:
-    runs on: ubuntu-latest
+    runs-on: ubuntu-latest
     
     steps:
     - name: Checkout repository
