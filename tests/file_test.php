@@ -6,11 +6,11 @@ class FileTest extend TestCase {
   
   private $projectFiles = [
     'index.html',
-
+    'character.php',
   ]
 
   private $apiFiles = [
-    
+    'character.php',
   ]
   
   public function test_files_exist () { // Test if the project files exist
